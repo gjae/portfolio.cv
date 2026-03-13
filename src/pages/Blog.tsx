@@ -47,7 +47,7 @@ export default function Blog({ isDark }: BlogProps) {
           className="mb-16"
         >
           <Link 
-            to="/" 
+            to="/portfolio.cv/" 
             className="inline-flex items-center gap-2 text-primary hover:underline mb-8 font-medium"
           >
             <ArrowLeft size={16} /> Volver al Portafolio

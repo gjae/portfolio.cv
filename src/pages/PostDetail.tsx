@@ -64,7 +64,7 @@ export default function PostDetail({ isDark }: PostDetailProps) {
       <div className="min-h-screen flex items-center justify-center">
         <div className="text-center">
           <h1 className="text-4xl font-bold mb-4">Post no encontrado</h1>
-          <Link to="/blog" className="text-primary hover:underline">Volver al blog</Link>
+          <Link to="/portfolio.cv/blog" className="text-primary hover:underline">Volver al blog</Link>
         </div>
       </div>
     );

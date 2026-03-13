@@ -15,7 +15,7 @@ export default function Navbar() {
     { name: 'Habilidades', href: '#habilidades', type: 'scroll' },
     { name: 'Formación', href: '#formacion', type: 'scroll' },
     { name: 'Proyectos', href: '#proyectos', type: 'scroll' },
-    { name: 'Blog', href: '/blog', type: 'route' },
+    { name: 'Blog', href: '/portfolio.cv/blog', type: 'route' },
     { name: 'Contacto', href: '#contacto', type: 'scroll' },
   ];
 

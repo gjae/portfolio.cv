@@ -52,8 +52,8 @@ export default function App() {
   return (
     <Router>
       <Routes>
-        <Route path="/" element={<MainLayout isDark={isDark} toggleDark={toggleDark} />} />
-        <Route path="/blog" element={
+        <Route path="/portfolio.cv" element={<MainLayout isDark={isDark} toggleDark={toggleDark} />} />
+        <Route path="/portfolio.cv/blog" element={
           <div className="flex h-screen overflow-hidden">
             <Navbar />
             <main className="flex-1 md:ml-[20%] md:mr-[1%] w-full md:w-[79%] h-screen overflow-y-auto">
@@ -62,7 +62,7 @@ export default function App() {
             <div className="hidden md:block fixed right-0 top-0 h-screen w-[1%] bg-black border-l border-white/10 z-50" />
           </div>
         } />
-        <Route path="/blog/:id" element={
+        <Route path="/portfolio.cv/blog/:id" element={
           <div className="flex h-screen overflow-hidden">
             <Navbar />
             <main className="flex-1 md:ml-[20%] md:mr-[1%] w-full md:w-[79%] h-screen overflow-y-auto">
